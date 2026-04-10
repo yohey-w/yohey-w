@@ -14,6 +14,9 @@ Context-oriented Dependency Documentation. AI-native dependency analysis that ge
 pip install codd-dev
 ```
 
+### [Shogun Speech-2-Text](https://github.com/yohey-w/shogun-speech-2-text)
+Real-time speech-to-text from WSL2. Captures Windows audio and streams live transcription — meetings, interviews, anything.
+
 ## Sponsor
 
 If these tools save you time, consider sponsoring:
